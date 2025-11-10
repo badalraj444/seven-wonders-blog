@@ -1,0 +1,9 @@
+- stylish font
+- underline , bold, italics
+- add links
+
+- add image caption
+
+- add nav bar
+
+- mimic more professional look : header, footer
