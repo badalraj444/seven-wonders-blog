@@ -6,7 +6,7 @@ function Wonder({name,lnk, desc}) {
     <div className='flex flex-col gap-5'>
         <h1 className='text-3xl font-bold'>{name}</h1>
         <img src={lnk} alt={name}/>
-        <p className='text-xl'>{desc}</p>
+        <p className='text-xl font-serif'>{desc}</p>
     </div>
   )
 }
